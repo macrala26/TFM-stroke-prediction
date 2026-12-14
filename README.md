@@ -47,6 +47,39 @@ El archivo CSV no está incluido en este repositorio. Para reproducir el anális
 
 El notebook incluido en este repositorio contiene el código documentado, las gráficas, las tablas y los resultados obtenidos durante el desarrollo del proyecto.
 
+## Instrucciones de ejecución 
+## Instrucciones de ejecución
+
+### Requisitos
+
+- Python 3.13.7.
+- Visual Studio Code con la extensión de Jupyter o un entorno compatible con Jupyter Notebook.
+- Dependencias especificadas en el archivo `requirements.txt`.
+
+### Estructura de carpetas
+
+Organizar los archivos de la siguiente manera:
+
+Proyecto/
+├── Data/
+│   └── stroke.csv
+└── stroke-prediction-tfm/
+    ├── README.md
+    ├── requirements.txt
+    └── TFM María Cristina Ahuja Lara.ipynb
+
+### Ejecución del notebook
+
+1. Descargar el repositorio.
+2. Obtener el conjunto de datos y colocarlo en la carpeta `Data` con el nombre `stroke.csv`.
+3. Crear y activar un entorno virtual de Python.
+4. Desde la carpeta del repositorio, instalar las dependencias mediante el siguiente comando:
+    pip install -r requirements.txt
+5. Abrir el notebook y seleccionar el entorno de Python correspondiente.
+6. Ejecutar todas las celdas de forma secuencial.
+
+El notebook incluye los resultados de ejecución, por lo que también puede consultarse directamente desde GitHub sin necesidad de instalar las dependencias.
+
 ## Alcance del estudio
 
 Este proyecto tiene fines académicos y de investigación. Los modelos desarrollados no están validados para su utilización en la práctica clínica.
