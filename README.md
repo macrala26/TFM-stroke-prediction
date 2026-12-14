@@ -38,6 +38,10 @@ El objetivo de este trabajo es identificar los factores asociados a la presencia
 
 ## Conjunto de datos 
 El conjunto de datos stroke.csv fue proporcionado por CEMP para el desarrollo del Trabajo Final de Máster y contiene originalmente 5110 observaciones.
+El conjunto de datos de referencia se encuentra disponible en Kaggle: 
+https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset
+
+El archivo CSV no está incluido en este repositorio. Para reproducir el análisis, es necesario disponer del conjunto de datos y guardarlo con el nombre stroke.csv
 
 ## Código
 
